@@ -1,0 +1,388 @@
+{
+  "name": "Misty City 🌆 Animated Theme",
+  "description": "A hazy cyan-teal theme inspired by the misty rooftop and city skyline scene",
+  "version": "1.1",
+  "authors": [
+    {
+      "name": "𝐑𝐢𝐬𝐤",
+      "id": "1113130615630471290"
+    }
+  ],
+  "semanticColors": {
+    "ANDROID_RIPPLE": [
+      "#10353b"
+    ],
+    "CONTEXT_MENU_BACKDROP_BACKGROUND": [
+      "#2d97a766"
+    ],
+    "CHAT_BACKGROUND": [
+      "#061214"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#144148"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#061214"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#0d2c31"
+    ],
+    "FORUM_POST_TAG_BACKGROUND": [
+      "#19545d"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#11383e"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "transparent"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#061214"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#091e22"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#061214"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND_PRESSED": [
+      "#091e22"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#FFFFFF"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#091e22"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#061214"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#061214"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#041012"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#0d2b30"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#133f46"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#0a2226"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#061214"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#061214"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#020606"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#020606"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#041012"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#061214"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#041012"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#061214"
+    ],
+    "BG_BACKDROP": [
+      "#00000066"
+    ],
+    "HOME_BACKGROUND": [
+      "#041012"
+    ],
+    "BORDER_FAINT": [
+      "#091e22"
+    ],
+    "BORDER_STRONG": [
+      "#091e22"
+    ],
+    "BORDER_SUBTLE": [
+      "#061214"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#0a2428"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#0a2428"
+    ],
+    "CHANNEL_ICON": [
+      "#88d3df"
+    ],
+    "EMBED_BACKGROUND": [
+      "#091e22"
+    ],
+    "HEADER_PRIMARY": [
+      "#ddf2f6"
+    ],
+    "HEADER_SECONDARY": [
+      "#c6eaf0"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#ddf2f6"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#DEDCDE"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#32a8ba"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#ddf2f6"
+    ],
+    "MENTION_BACKGROUND": [
+      "#10343a"
+    ],
+    "MENTION_FOREGROUND": [
+      "#27818e"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#19545d"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#19545d"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BORDER": [
+      "#061214"
+    ],
+    "REDESIGN_BUTTON_DANGER_BACKGROUND": [
+      "#27818e"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#48bcce"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#ddf2f6"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#091e22"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#1e6570"
+    ],
+    "STATUS_DANGER": [
+      "#36b6ca"
+    ],
+    "STATUS_DANGER_BACKGROUND": [
+      "#36b6ca"
+    ],
+    "STATUS_DANGER_TEXT": [
+      "#36b6ca"
+    ],
+    "POLLS_NORMAL_FILL_HOVER": [
+      "#0b272c"
+    ],
+    "POLLS_NORMAL_IMAGE_BACKGROUND": [
+      "#092024"
+    ],
+    "POLLS_VICTOR_FILL": [
+      "#123d43"
+    ],
+    "TEXT_LINK": [
+      "#81d1dd"
+    ],
+    "TEXT_MUTED": [
+      "#32a8ba"
+    ],
+    "TEXT_NORMAL": [
+      "#ddf2f6"
+    ],
+    "TEXT_PRIMARY": [
+      "#ddf2f6"
+    ],
+    "TEXT_SECONDARY": [
+      "#32a8ba"
+    ],
+    "KEYBOARD": [
+      "#061214"
+    ],
+    "PANEL_BG": [
+      "#061214"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#041012"
+    ]
+  },
+  "rawColors": {
+    "BLUE_260": "#257a87",
+    "BLUE_300": "#237682",
+    "BLUE_330": "#22727e",
+    "BLUE_345": "#ddf2f6",
+    "BLUE_360": "#1f6772",
+    "BLUE_400": "#288a99",
+    "BLUE_430": "#1c5f6a",
+    "BLUE_460": "#1a5862",
+    "BLUE_500": "#19545d",
+    "BLUE_530": "#18515a",
+    "BLUE_560": "#174c54",
+    "BLUE_600": "#164950",
+    "BLUE_630": "#144148",
+    "BLUE_660": "#113a40",
+    "BLUE_700": "#0f3338",
+    "BRAND_200": "#278493",
+    "BRAND_260": "#257a87",
+    "BRAND_300": "#237682",
+    "BRAND_330": "#22727e",
+    "BRAND_345": "#ddf2f6",
+    "BRAND_360": "#ddf2f6",
+    "BRAND_400": "#288a99",
+    "BRAND_430": "#1c5f6a",
+    "BRAND_460": "#1a5862",
+    "BRAND_500": "#2d97a7",
+    "BRAND_530": "#18515a",
+    "BRAND_560": "#ddf2f6",
+    "BRAND_600": "#164950",
+    "BRAND_630": "#144148",
+    "BRAND_660": "#113a40",
+    "BRAND_700": "#0f3338",
+    "BRAND_730": "#174c54",
+    "PLUM_1": "#32a8ba",
+    "PLUM_10": "#32a8ba",
+    "PLUM_11": "#2d97a7",
+    "PLUM_13": "#0d2b30",
+    "PLUM_15": "#0b272c",
+    "PLUM_16": "#0e3136",
+    "PLUM_17": "#091e22",
+    "PLUM_18": "#061214",
+    "PLUM_19": "#061214",
+    "PLUM_20": "#061214",
+    "PLUM_21": "#0b272c",
+    "PLUM_22": "#081011",
+    "PLUM_24": "#08191b",
+    "PLUM_25": "#091213",
+    "PLUM_3": "#ddf2f6",
+    "PLUM_4": "#cfedf2",
+    "PLUM_6": "#ddf2f6",
+    "PLUM_9": "#32a8ba",
+    "PRIMARY_100": "#FFFFFF",
+    "PRIMARY_200": "#ffffff",
+    "PRIMARY_300": "#278493",
+    "PRIMARY_330": "#fcfdfd",
+    "PRIMARY_360": "#fcfdfd",
+    "PRIMARY_400": "#ffffff",
+    "PRIMARY_460": "#113b41",
+    "PRIMARY_500": "#19545d",
+    "PRIMARY_530": "#18515a",
+    "PRIMARY_600": "#091e22",
+    "PRIMARY_630": "#081c20",
+    "PRIMARY_645": "#061214",
+    "PRIMARY_660": "#092125",
+    "PRIMARY_700": "#092125",
+    "PRIMARY_730": "#092125",
+    "PRIMARY_800": "#092024",
+    "GREEN_260": "#257a87",
+    "GREEN_300": "#237682",
+    "GREEN_330": "#22727e",
+    "GREEN_345": "#ddf2f6",
+    "GREEN_360": "#86d2de",
+    "GREEN_400": "#288a99",
+    "GREEN_430": "#1c5f6a",
+    "GREEN_460": "#1a5862",
+    "GREEN_500": "#19545d",
+    "GREEN_530": "#18515a",
+    "GREEN_560": "#174c54",
+    "GREEN_600": "#164950",
+    "GREEN_630": "#144148",
+    "GREEN_660": "#113a40",
+    "GREEN_700": "#0f3338",
+    "GUILD_BOOSTING_PINK": "#1d606b",
+    "GUILD_BOOSTING_PURPLE": "#1d606b",
+    "GUILD_BOOSTING_PURPLE_FOR_GRADIENTS": "#1d606b",
+    "RED_260": "#257a87",
+    "RED_300": "#237682",
+    "RED_330": "#22727e",
+    "RED_345": "#36b6ca",
+    "RED_360": "#1f6772",
+    "RED_400": "#5ec4d4",
+    "RED_430": "#36b6ca",
+    "RED_460": "#1a5862",
+    "RED_500": "#19545d",
+    "RED_530": "#18515a",
+    "RED_560": "#174c54",
+    "RED_600": "#164950",
+    "RED_630": "#144148",
+    "RED_660": "#113a40",
+    "RED_700": "#0f3338",
+    "ROLE_DEFAULT": "#FFFFFF",
+    "ORANGE_260": "#257a87",
+    "ORANGE_300": "#237682",
+    "ORANGE_330": "#22727e",
+    "ORANGE_345": "#ddf2f6",
+    "ORANGE_360": "#1f6772",
+    "ORANGE_400": "#288a99",
+    "ORANGE_430": "#1c5f6a",
+    "ORANGE_460": "#1a5862",
+    "ORANGE_500": "#19545d",
+    "ORANGE_530": "#18515a",
+    "ORANGE_560": "#174c54",
+    "ORANGE_600": "#164950",
+    "ORANGE_630": "#144148",
+    "ORANGE_660": "#113a40",
+    "ORANGE_700": "#0f3338",
+    "YELLOW_260": "#257a87",
+    "YELLOW_300": "#237682",
+    "YELLOW_330": "#22727e",
+    "YELLOW_345": "#ddf2f6",
+    "YELLOW_360": "#1f6772",
+    "YELLOW_400": "#288a99",
+    "YELLOW_430": "#1c5f6a",
+    "YELLOW_460": "#1a5862",
+    "YELLOW_500": "#19545d",
+    "YELLOW_530": "#18515a",
+    "YELLOW_560": "#174c54",
+    "YELLOW_600": "#164950",
+    "YELLOW_630": "#144148",
+    "YELLOW_660": "#113a40",
+    "YELLOW_700": "#0f3338",
+    "WHITE_500": "#FFFFFF",
+    "WHITE_630": "#2f9eaf"
+  },
+  "fonts": {
+    "ABCGintoNord-ExtraBold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-Bold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-BoldItalic": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-BoldItalic.ttf?raw=1",
+    "ggsans-ExtraBold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Bold.ttf?raw=1",
+    "ggsans-ExtraBoldItalic": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-BoldItalic.ttf?raw=1",
+    "ggsans-Medium": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-MediumItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-Normal": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-NormalItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-Semibold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "ggsans-SemiboldItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Bold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-ExtraBold": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Medium": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Normal": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-NormalItalic": "https://github.com/VodkaXMartini/images/raw/main/Roboto-Regular.ttf?raw=1",
+    "NotoSans-Semibold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Medium.ttf?raw=1",
+    "SourceCodePro-Semibold": "https://github.com/Quinxxxx/Meloso/blob/main/Meloso-Medium.ttf?raw=1"
+  },
+  "plus": {
+    "version": 0,
+    "iconpack": "rosiecord-plumpy",
+    "mentionLineColor": "#e2f5f8"
+  },
+  "spec": 2,
+  "background": {
+    "url": "https://i.postimg.cc/jdGWzvZH/ezgif-186f9052ee45220d.gif",
+    "alpha": 0.5,
+    "blur": 0.75
+  }
+}
